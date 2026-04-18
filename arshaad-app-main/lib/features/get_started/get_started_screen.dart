@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:go_router/go_router.dart';
 import 'package:my_project/core/utils/app_assets.dart';
 import 'package:my_project/core/utils/app_colors.dart';
 import 'package:my_project/core/widgets/custom_button.dart';
@@ -62,7 +63,9 @@ class GetStartedScreen extends StatelessWidget {
                     CustomButton(
                       width: 300.w,
                       height: 50.h,
-                      onPressed: () {},
+                      onPressed: () {
+                        context.go('/auth');
+                      },
                       backgroundColor: AppColors.getStartedButtonColor,
                       textColor: AppColors.whiteColor,
                       text: 'Get Started',
@@ -182,7 +185,9 @@ class GetStartedScreen extends StatelessWidget {
                             ),
                             SizedBox(height: 50.h),
                             CustomButton(
-                              onPressed: () {},
+                              onPressed: () {
+                                context.go('/auth');
+                              },
                               width: 299.w,
                               height: 60.h,
                               backgroundColor: AppColors.getStartedButtonColor,

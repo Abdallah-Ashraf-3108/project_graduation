@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:go_router/go_router.dart';
 import 'package:my_project/core/utils/app_colors.dart';
 import 'package:my_project/core/widgets/custom_button.dart';
 import 'package:my_project/features/auth/widgets/custom_text_form_field.dart';
@@ -64,7 +65,7 @@ class _SignInFieldsState extends State<SignInFields> {
                 child: Text(
                   'Forgot Password?',
                   style: TextStyle(
-                    color: AppColors.hintTextColor,
+                    color: AppColors.secondaryColor,
                     fontSize: 10.sp,
                     fontWeight: FontWeight.w400,
                   ),
@@ -92,10 +93,12 @@ class _SignInFieldsState extends State<SignInFields> {
           SizedBox(height: 20.h),
           CustomButton(
             text: 'Sign In',
-            backgroundColor: AppColors.secondaryColor,
+            backgroundColor: AppColors.getStartedButtonColor,
             textColor: AppColors.whiteColor,
             onPressed: () {
-              if (formKey.currentState!.validate()) {}
+              if (formKey.currentState!.validate()) {
+                context.go('/welcome');
+              }
             },
           ),
         ],

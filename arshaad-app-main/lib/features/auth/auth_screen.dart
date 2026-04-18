@@ -22,10 +22,11 @@ class _AuthScreenState extends State<AuthScreen> {
       body: Center(
         child: Container(
           width: 360.w,
-          height: 750.h,
+          height: 700.h,
           decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(32.r),
-            color: AppColors.containerBackgroundColor,
+            color: AppColors.numbersCardColor.withOpacity(0.7),
+            borderRadius: BorderRadius.circular(16.r),
+            border: Border.all(color: Colors.white.withOpacity(0.08)),
           ),
           alignment: Alignment.center,
           child: SingleChildScrollView(
@@ -55,7 +56,7 @@ class _AuthScreenState extends State<AuthScreen> {
                     style: TextStyle(
                       fontSize: 18.sp,
                       fontWeight: FontWeight.w500,
-                      color: AppColors.secondaryColor,
+                      color: AppColors.hintTextColor,
                     ),
                   ),
                   SizedBox(height: 40.h),
@@ -79,7 +80,7 @@ class _AuthScreenState extends State<AuthScreen> {
                             width: 170.w,
                             height: 42.h,
                             decoration: BoxDecoration(
-                              color: AppColors.secondaryColor,
+                              color: AppColors.getStartedButtonColor,
                               borderRadius: BorderRadius.circular(25.r),
                               boxShadow: [
                                 BoxShadow(
@@ -110,7 +111,7 @@ class _AuthScreenState extends State<AuthScreen> {
                                       fontSize: 14.sp,
                                       fontWeight: FontWeight.w600,
                                       color: _isSignIn
-                                          ? AppColors.bottomSheetColor
+                                          ? AppColors.whiteColor
                                           : Colors.white.withOpacity(0.5),
                                     ),
                                   ),
@@ -132,7 +133,7 @@ class _AuthScreenState extends State<AuthScreen> {
                                       fontSize: 14.sp,
                                       fontWeight: FontWeight.w600,
                                       color: !_isSignIn
-                                          ? AppColors.bottomSheetColor
+                                          ? AppColors.whiteColor
                                           : Colors.white.withOpacity(0.5),
                                     ),
                                   ),
