@@ -183,7 +183,7 @@ class GetStartedScreen extends StatelessWidget {
                             SizedBox(height: 50.h),
                             CustomButton(
                               onPressed: () {},
-                              width: 300.w,
+                              width: 299.w,
                               height: 60.h,
                               backgroundColor: AppColors.getStartedButtonColor,
                               textColor: AppColors.whiteColor,
