@@ -220,7 +220,7 @@ class _SignInFieldsState extends State<SignUpFields> {
           SizedBox(height: 20.h),
           CustomButton(
             text: 'Create Account',
-            backgroundColor: AppColors.secondaryColor,
+            backgroundColor: AppColors.getStartedButtonColor,
             textColor: AppColors.whiteColor,
             onPressed: () {
               if (formKey.currentState!.validate()) {}

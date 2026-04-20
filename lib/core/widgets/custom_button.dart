@@ -10,23 +10,28 @@ class CustomButton extends StatelessWidget {
     this.backgroundColor,
     this.icon,
     this.textColor,
+    this.width,
+    this.height,
   });
   final String text;
   final VoidCallback? onPressed;
   final Color? backgroundColor;
   final Color? textColor;
   final Widget? icon;
+  final double? width;
+  final double? height;
 
   @override
   Widget build(BuildContext context) {
     return SizedBox(
-      width: double.infinity,
-      height: 60.h,
+      width: width ?? double.infinity,
+      height: height ?? 60.h,
       child: ElevatedButton(
         onPressed: onPressed,
         style: ElevatedButton.styleFrom(
           minimumSize: const Size(double.infinity, 50),
           backgroundColor: backgroundColor ?? AppColors.primaryColor,
+          foregroundColor: textColor ?? AppColors.whiteColor,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(12.r),
           ),
@@ -39,6 +44,7 @@ class CustomButton extends StatelessWidget {
               SizedBox(width: 8.w),
             ],
             Text(
+              textAlign: TextAlign.center,
               text,
               style: TextStyle(
                 fontSize: 16.sp,
